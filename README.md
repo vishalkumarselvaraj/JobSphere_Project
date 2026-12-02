@@ -301,6 +301,6 @@ B.Tech – Information Technology
 
 <div align="center">
 
-### Built with ❤️ using Java Full Stack Technologies
+### Built with using Java Full Stack Technologies
 
 </div>
