@@ -1,37 +1,18 @@
-<div align="center">
+ <div align="center">
 
 # 💼 JobSphere
 
-### Modern Full-Stack Job Portal & Recruitment Platform
+### Full Stack Job Portal and Recruitment Management System
 
-<p align="center">
-  A modern full-stack job portal built with Spring Boot, React, MongoDB, and Tailwind CSS — providing job discovery, search, filtering, job creation, updates, deletion, detailed job views, and a production-ready REST API.
-</p>
+A full-stack web application developed to connect employers and job seekers through a single platform. It allows users to create, manage, search, and explore job opportunities with an easy-to-use interface.
 
-<!-- Technology Badges -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-17-007396?style=for-the-badge&logo=java&logoColor=white" alt="Java 17" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-3.4.1-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Boot 3.4.1" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/React-19.0.0-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19" />
-  <img src="https://img.shields.io/badge/Vite-6.0.7-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite 6" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-4.0.0-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind 4" />
-</p>
+**Developed by Vishal Kumar S.**
 
-<p align="center">
-  Author: <b>Mohammad Asfin</b> &nbsp;|&nbsp; Stack: <b>Java Full Stack</b> &nbsp;|&nbsp; Database: <b>MongoDB</b> &nbsp;|&nbsp; License: <b>MIT</b> &nbsp;|&nbsp; Version: <b>1.0.0</b>
-</p>
-
-<p align="center">
-  <a href="#-quick-start">🚀 Quick Start</a> •
-  <a href="#-api-docs">📚 API Docs</a> •
-  <a href="#-architecture">🏗️ Architecture</a> •
-  <a href="#-configuration">⚙️ Configuration</a> •
-  <a href="#-deployment">🚀 Deployment</a> •
-  <a href="#-contributing">🤝 Contributing</a> •
-  <a href="#-report-bug">🐛 Report Bug</a> •
-  <a href="#-request-feature">💡 Request Feature</a>
-</p>
+![Java](https://img.shields.io/badge/Java-17-orange?style=for-the-badge&logo=java)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.4.1-6DB33F?style=for-the-badge&logo=spring)
+![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)
+![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss)
 
 </div>
 
@@ -39,170 +20,287 @@
 
 ## 📌 Project Overview
 
-JobSphere is a professional full-stack application connecting top tech talent with innovative employers. It provides a robust, seamless ecosystem where **Employers** can seamlessly post and manage job opportunities, and **Employees** can browse, search, and apply for roles tailored to their exact skill set.
+JobSphere is a full-stack job portal designed to make job searching and job management easier. It provides a platform where job providers can publish job vacancies and job seekers can explore available opportunities.
 
-| Layer | Technology | Responsibility |
-|---|---|---|
-| **Frontend** | React 19 | User interface & core logic |
-| **Build Tool** | Vite 6 | Development server & bundling |
-| **Styling** | Tailwind CSS v4 | UI components & layout |
-| **Routing** | React Router v7 | SPA navigation |
-| **HTTP Client** | Axios | API communication |
-| **Backend** | Spring Boot 3.4.1 | Core REST API |
-| **Database** | MongoDB Atlas | Persistence (`JobListing.JobPost`) |
-| **Documentation** | Springdoc OpenAPI | Swagger UI endpoints |
+The application allows users to search for jobs, filter opportunities based on location and job type, view detailed job information, and manage job postings.
 
----
+The frontend is developed using React.js, while the backend is developed using Java Spring Boot. MongoDB is used to store and manage job-related information.
 
 ## ✨ Key Features
 
-### 👨‍💼 Employer Features
-- **Job Management**: Create, update, and completely delete job postings.
-- **Structured Forms**: Professional multi-input form validating titles, tech stacks, experience, and salaries.
+### 👨‍💼 Job Management
+- Create and publish new job opportunities.
+- Update existing job details.
+- Delete job postings.
+- Manage job information through structured forms.
 
-### 👨‍💻 Employee Features
-- **Job Discovery**: Live, responsive feed of available opportunities.
-- **Filtering**: Dropdown filters to refine by Job Type and Location.
-- **Detailed Views**: Dedicated URLs (`/jobs/:id`) containing rich descriptions and required tech stacks.
+### 👨‍💻 Job Search
+- View all available job opportunities.
+- Search jobs using keywords.
+- Filter jobs based on location.
+- Filter jobs based on job type.
+- View detailed job descriptions.
 
-### 🔎 Search
-The backend utilizes `SearchRepositoryImpl` featuring dynamic `$or` logic to match case-insensitive keywords simultaneously across `title`, `description`, `profile`, `technologies`, `company`, and `location`. No Atlas Search indexing is required.
+### 🔎 Search Functionality
+- Search jobs using job titles, company names, skills, and descriptions.
+- Supports case-insensitive keyword searching.
+- Retrieve matching job results from MongoDB.
+
+### 🎨 User Interface
+- Responsive and user-friendly design.
+- Easy navigation between different pages.
+- Organized job listings with detailed information.
+- Modern interface using Tailwind CSS.
 
 ### 🧪 Demo Mode
-Designed to run serverless via LocalStorage. Toggling `VITE_DEMO_MODE=true` instantly switches the React app into a standalone sandbox featuring 20 realistic mock jobs for UI demonstration.
+- Supports demo mode using browser LocalStorage.
+- Displays sample job listings without requiring a backend connection.
+- Allows demonstration of basic job management operations.
 
 ---
 
-## 🏗️ Architecture
+## 🛠️ Technologies Used
+
+| Category | Technology |
+|---|---|
+| Frontend | React.js 19 |
+| Styling | Tailwind CSS 4 |
+| Build Tool | Vite 6 |
+| Routing | React Router 7 |
+| HTTP Client | Axios |
+| Backend | Java 17 |
+| Framework | Spring Boot 3.4.1 |
+| Database | MongoDB |
+| API | REST API |
+| API Documentation | Swagger / OpenAPI |
+| Version Control | Git & GitHub |
+
+---
+
+## 🏗️ System Architecture
+
+The application follows a three-layer architecture.
 
 ```mermaid
-flowchart LR
-    User([User Browser]) <--> |React Router| Vite[Vite 6 / React 19]
-    Vite <--> |Axios HTTP| Spring[Spring Boot 3.4.1]
-    Spring <--> |Spring Data| Mongo[(MongoDB Atlas)]
-    Spring --> |OpenAPI 3| Swagger[Swagger UI]
+flowchart TD
+    A[User / Browser]
+    B[Frontend - React.js]
+    C[Backend - Java Spring Boot]
+    D[REST API]
+    E[MongoDB Database]
+
+    A <--> B
+    B <--> D
+    D <--> C
+    C <--> E
 ```
+
+### Architecture Explanation
+
+1. **Frontend:** React.js provides the user interface and handles user interactions.
+2. **Backend:** Java Spring Boot processes requests and manages application logic.
+3. **REST API:** Connects the frontend and backend for data communication.
+4. **Database:** MongoDB stores and retrieves job-related information.
 
 ---
 
-## 📦 Project Structure
+## 📂 Project Structure
 
 ```text
 JobSphere/
-├── Backend/
+│
+├── backend/
 │   ├── src/
 │   │   ├── main/
 │   │   │   ├── java/com/jobsphere/joblisting/
-│   │   │   │   ├── controller/   # REST Controllers (PostController)
-│   │   │   │   ├── model/        # Document Entities (Post)
-│   │   │   │   └── repository/   # MongoDB Repositories
+│   │   │   │   ├── controller/
+│   │   │   │   │   └── PostController.java
+│   │   │   │   │
+│   │   │   │   ├── model/
+│   │   │   │   │   └── Post.java
+│   │   │   │   │
+│   │   │   │   └── repository/
+│   │   │   │       ├── PostRepository.java
+│   │   │   │       ├── SearchRepository.java
+│   │   │   │       └── SearchRepositoryImpl.java
+│   │   │   │
 │   │   │   └── resources/
 │   │   │       └── application.properties
+│   │   │
+│   │   └── test/
 │   ├── pom.xml
 │   └── mvnw.cmd
 │
-├── Frontend/
+├── frontend/
 │   ├── src/
-│   │   ├── components/  # Reusable UI (Navbar, JobForm)
-│   │   ├── pages/       # Route Views (Home, Feed, JobDetails)
-│   │   ├── services/    # Axios API layer (jobService.js)
-│   │   └── data/        # Fallback Mock Data
+│   │   ├── components/
+│   │   │   ├── Navbar.jsx
+│   │   │   └── JobForm.jsx
+│   │   │
+│   │   ├── pages/
+│   │   │   ├── Home.jsx
+│   │   │   ├── Feed.jsx
+│   │   │   ├── Create.jsx
+│   │   │   ├── Dashboard.js
+│   │   │   └── JobDetails.jsx
+│   │   │
+│   │   ├── services/
+│   │   │   └── jobService.js
+│   │   │
+│   │   └── data/
+│   │       └── demoJobs.js
+│   │
 │   ├── package.json
 │   ├── vite.config.js
-│   └── .env
+│   └── .env.example
 │
-├── .gitignore
 └── README.md
 ```
 
 ---
 
-## ⚙️ Configuration
+## ⚙️ Installation and Setup
 
-### Environment Variables
+### Prerequisites
 
-**Backend (`application.properties`)**
-The application relies on the system terminal environment for security. 
+Make sure the following software is installed:
+
+- Java JDK 17
+- Node.js and npm
+- MongoDB Atlas account or a MongoDB connection URI
+- Visual Studio Code or IntelliJ IDEA
+- Git
+
+### 1. Clone the Repository
+
 ```bash
-# Set this in your PowerShell session before running the backend:
-$env:MONGODB_URI="mongodb+srv://<username>:<password>@cluster0.xxx.mongodb.net/?retryWrites=true&w=majority"
+git clone https://github.com/YOUR_USERNAME/JobSphere.git
 ```
 
-**Frontend (`Frontend/.env`)**
+Navigate to the project folder:
+
+```bash
+cd JobSphere
+```
+
+### 2. Backend Setup
+
+Navigate to the backend folder:
+
+```bash
+cd backend
+```
+
+Set your MongoDB connection URI in PowerShell:
+
+```powershell
+$env:MONGODB_URI="YOUR_MONGODB_CONNECTION_STRING"
+```
+
+Run the Spring Boot application:
+
+```powershell
+.\mvnw.cmd clean compile
+.\mvnw.cmd spring-boot:run
+```
+
+The backend will run at:
+
+```text
+http://localhost:8080
+```
+
+### 3. Frontend Setup
+
+Open another terminal and navigate to the frontend folder:
+
+```bash
+cd frontend
+```
+
+Install the dependencies:
+
+```bash
+npm install
+```
+
+Configure the `.env` file:
+
 ```env
 VITE_API_URL=http://localhost:8080
 VITE_DEMO_MODE=false
 ```
 
----
+Start the frontend:
 
-## 🚀 Quick Start
-
-### 1. Start the Backend
-
-Open a fresh PowerShell terminal, set your cluster URI, and start Spring Boot:
-
-```powershell
-cd "D:\Java Full Stack\JobSphere\Backend"
-
-$env:MONGODB_URI="mongodb+srv://<your-username>:<your-password>@cluster0.abcde.mongodb.net/?retryWrites=true&w=majority"
-
-.\mvnw.cmd clean compile
-.\mvnw.cmd spring-boot:run
-```
-*The API will boot at `http://localhost:8080/`.*
-
-### 2. Start the Frontend
-
-Open a second PowerShell terminal:
-
-```powershell
-cd "D:\Java Full Stack\JobSphere\Frontend"
-npm install
+```bash
 npm run dev
 ```
-*Vite will start the client at `http://localhost:5173/`.*
+
+The frontend will run at:
+
+```text
+http://localhost:5173
+```
 
 ---
 
-## 📚 API Docs
+## 📚 REST API Endpoints
 
-When the backend is running, visual documentation is auto-generated at:
-👉 **[http://localhost:8080/swagger-ui/index.html](http://localhost:8080/swagger-ui/index.html)**
+The backend provides REST APIs to manage job information.
 
-### Core Endpoints
-
-| Method | Endpoint | Description |
+| HTTP Method | Endpoint | Description |
 |---|---|---|
-| `GET` | `/allPosts` | Retrieve all jobs |
-| `GET` | `/posts/{text}` | Search jobs across all fields |
-| `POST` | `/post` | Create a new job |
-| `PUT` | `/post` | Update an existing job |
-| `DELETE` | `/post/{id}` | Delete a job permanently |
+| GET | `/allPosts` | Retrieve all job listings |
+| GET | `/posts/{text}` | Search for jobs |
+| POST | `/post` | Create a new job |
+| PUT | `/post` | Update job details |
+| DELETE | `/post/{id}` | Delete a job |
+
+### API Documentation
+
+Swagger UI is available when the backend is running:
+
+```text
+http://localhost:8080/swagger-ui/index.html
+```
 
 ---
 
-## 🚀 Deployment
+## 💡 Future Enhancements
 
-### Vercel Deployment (Frontend)
-1. Import the repository into Vercel.
-2. Set the Root Directory to `Frontend`.
-3. Set Framework Preset to `Vite`.
-4. Ensure environment variables are configured in the Vercel dashboard:
-   - `VITE_DEMO_MODE=false`
-   - `VITE_API_URL=<YOUR_DEPLOYED_BACKEND_URL>`
-   *(Note: For SPA routing, Vercel natively handles the `dist` folder generated by `npm run build`.)*
+- User registration and login authentication.
+- Separate employer and job seeker dashboards.
+- Online job application submission.
+- Resume upload and management.
+- Application tracking system.
+- Email notifications for job opportunities.
+- AI-based job recommendations.
 
 ---
 
-## 🐛 Troubleshooting
+## 🎯 Project Objective
 
-- **MongoDB "Connection string is invalid"**: The `$env:MONGODB_URI` was not exported in your terminal session before running `./mvnw.cmd`.
-- **CORS Errors in Browser**: Ensure `VITE_API_URL` correctly points to the active Spring Boot backend, and that the backend `@CrossOrigin` annotation in `PostController` whitelists your frontend origin.
-- **Port 8080 or 5173 Already in Use**: Kill any zombie Java or Node processes occupying the ports.
+The main objective of JobSphere is to simplify the job searching and recruitment process by providing an easy-to-use platform for managing job opportunities.
+
+This project demonstrates full-stack development concepts, REST API integration, database management, and CRUD operations using modern web technologies.
+
+---
+
+## 👨‍💻 Developer
+
+**Vishal Kumar S.**
+
+B.Tech – Information Technology
+
+**Project:** JobSphere – Full Stack Job Portal and Recruitment Management System
+
+**Technologies:** React.js | Java | Spring Boot | MongoDB | Tailwind CSS
 
 ---
 
 <div align="center">
-  <p>Built with 💼 by Mohammad Asfin</p>
+
+### Built with ❤️ using Java Full Stack Technologies
+
 </div>
